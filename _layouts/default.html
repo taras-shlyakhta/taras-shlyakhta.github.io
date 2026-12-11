@@ -23,7 +23,7 @@
       {% for key in order %}{% if key == "blog" and site.posts.size == 0 %}{% continue %}{% endif %}<a href="{{ prefix }}{{ site.data.paths[key] }}"{% if key == ref %} class="on" aria-current="page"{% endif %}>{{ t.nav[key] }}</a>{% endfor %}
     </nav>
     <div class="lang" aria-label="Language">
-      {% for l in site.data.langs %}<a href="{{ l.prefix }}{{ path }}"{% if l.code == lang %} class="on" aria-current="true"{% endif %} hreflang="{{ l.code }}">{{ l.label }}</a>{% endfor %}
+      {% for l in site.data.langs %}{% assign href = l.prefix | append: path %}{% if page.tkey %}{% assign tr = site.posts | where: "tkey", page.tkey | where: "lang", l.code | first %}{% if tr %}{% assign href = tr.url %}{% endif %}{% endif %}<a href="{{ href }}"{% if l.code == lang %} class="on" aria-current="true"{% endif %} hreflang="{{ l.code }}">{{ l.label }}</a>{% endfor %}
     </div>
   </div>
 </header>
