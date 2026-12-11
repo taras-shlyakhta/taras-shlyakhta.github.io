@@ -19,7 +19,8 @@ img{max-width:100%}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* Header: logo, language switch, tabs */
-.top{border-bottom:1px solid var(--rule)}
+.top{border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:10;background:var(--paper)}
+@media (max-width:700px){.top{top:-68px}}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:10px}
 .brand{display:flex;align-items:center}
 .brand img{display:block;height:44px;width:auto;mix-blend-mode:multiply}
