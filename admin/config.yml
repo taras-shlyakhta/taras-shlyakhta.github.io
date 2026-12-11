@@ -1,0 +1,97 @@
+# Admin panel settings (Sveltia CMS). The panel edits files in this repository.
+backend:
+  name: github
+  repo: taras-shlyakhta/taras-shlyakhta.github.io
+  branch: main
+
+site_url: https://taras-shlyakhta.github.io
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: posts
+    label: Блог
+    label_singular: запис
+    folder: _posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{fields.urlname}}"
+    summary: "{{title}} ({{lang}})"
+    sortable_fields: [title, lang]
+    fields:
+      - label: Заголовок
+        name: title
+        widget: string
+      - label: Мова
+        name: lang
+        widget: select
+        default: uk
+        options:
+          - {label: Українська, value: uk}
+          - {label: English, value: en}
+          - {label: Slovenčina, value: sk}
+      - label: Адреса запису (латинкою)
+        name: urlname
+        widget: string
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "Лише малі латинські літери, цифри й дефіси, наприклад: nichna-zmina"]
+        hint: "Стане частиною адреси сторінки. Задається один раз, під час створення."
+      - label: Ключ перекладу
+        name: tkey
+        widget: string
+        required: false
+        hint: "Однаковий для всіх мовних версій одного запису, наприклад: night-shift. Якщо перекладів немає, лиши порожнім."
+      - label: Перекладено з
+        name: translated_from
+        widget: select
+        required: false
+        options:
+          - {label: української, value: uk}
+          - {label: англійської, value: en}
+          - {label: словацької, value: sk}
+        hint: "Заповнюй лише в перекладах. В оригіналі лиши порожнім."
+      - label: Текст
+        name: body
+        widget: markdown
+
+  - name: data
+    label: Публікації
+    files:
+      - name: papers
+        label: Список публікацій
+        file: _data/papers.yml
+        fields:
+          - label: Статті про ШІ (нові зверху)
+            label_singular: стаття
+            name: ai
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - {label: Назва, name: title, widget: string}
+              - {label: Де опубліковано, name: venue, widget: string, default: Zenodo}
+              - {label: Дата, name: date, widget: string, hint: "Рік або рік-місяць, наприклад 2026-11"}
+              - {label: DOI, name: doi, widget: string, hint: "Без https://doi.org/, наприклад 10.5281/zenodo.123"}
+              - {label: DOI даних, name: data_doi, widget: string, required: false}
+              - label: Проєкт
+                name: project
+                widget: select
+                required: false
+                options:
+                  - {label: Galatea Unleashed, value: unleashed}
+              - label: Короткий опис
+                name: summary
+                widget: object
+                required: false
+                fields:
+                  - {label: English, name: en, widget: text, required: false}
+                  - {label: Slovenčina, name: sk, widget: text, required: false}
+                  - {label: Українська, name: uk, widget: text, required: false}
+          - label: Ранні клінічні роботи
+            label_singular: робота
+            name: early
+            widget: list
+            summary: "{{year}} · {{title}}"
+            fields:
+              - {label: Рік, name: year, widget: number, value_type: int}
+              - {label: Назва, name: title, widget: string}
+              - {label: Журнал, name: journal, widget: string, required: false}
