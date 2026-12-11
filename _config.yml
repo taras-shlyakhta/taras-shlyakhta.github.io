@@ -8,4 +8,4 @@ defaults:
   - scope: {path: "", type: posts}
     values: {layout: post, ref: blog, lang: en}
 # Web3Forms access key for the comment and contact forms. Empty = forms are hidden.
-comments_key: ""
+comments_key: "85f9b827-9121-4f15-bfd1-528db834da13"
