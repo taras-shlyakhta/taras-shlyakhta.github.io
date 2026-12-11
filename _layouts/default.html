@@ -31,7 +31,8 @@
 {{ content }}
 </main>
 <footer class="end">
-  <div class="wrap"><p>{{ t.foot_independent }}</p><p>{{ t.foot_ai }}</p></div>
+  <div class="wrap"><p>{{ t.foot_independent }}</p><p>{{ t.foot_ai }}</p>
+    {% assign y = site.time | date: "%Y" %}<p>© 2026{% if y != "2026" %}–{{ y }}{% endif %} Taras Shlyakhta. {{ t.foot_cc | replace: "CC BY 4.0", '<a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>' }}</p></div>
 </footer>
 <script data-goatcounter="https://taras-shlyakhta.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

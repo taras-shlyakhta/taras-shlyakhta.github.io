@@ -53,6 +53,7 @@ en:
     ok: "Thank you. Your message has been delivered."
     fail: "The message could not be sent. Please try again later."
     privacy: "The form is delivered to the author's mailbox by Web3Forms."
+  foot_cc: "Texts are available under the CC BY 4.0 licence. The emblem and photographs are not covered by it."
 sk:
   site_title: "Presnosť v medziach"
   headline: "Presnosť v medziach je zrelosť"
@@ -108,6 +109,7 @@ sk:
     ok: "Ďakujem. Vaša správa bola doručená."
     fail: "Správu sa nepodarilo odoslať. Skúste to, prosím, neskôr."
     privacy: "Formulár doručuje do schránky autora služba Web3Forms."
+  foot_cc: "Texty sú dostupné pod licenciou CC BY 4.0. Na emblém a fotografie sa nevzťahuje."
 uk:
   site_title: "Точність у межах"
   headline: "Точність у межах — це зрілість"
@@ -163,3 +165,4 @@ uk:
     ok: "Дякую. Ваше повідомлення доставлено."
     fail: "Не вдалося надіслати повідомлення. Спробуйте, будь ласка, пізніше."
     privacy: "Форму доставляє до скриньки автора сервіс Web3Forms."
+  foot_cc: "Тексти доступні за ліцензією CC BY 4.0. На емблему та фотографії вона не поширюється."
