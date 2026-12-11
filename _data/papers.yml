@@ -17,7 +17,7 @@ ai:
     summary:
       en: "A 2 × 2 factorial study with a measurement of expert reliability. It tests whether a local model with unchanged weights decides better when given a memory of 26 clinician-written lessons and code checks on its answers."
       sk: "Faktoriálna štúdia 2 × 2 s meraním spoľahlivosti experta. Overuje, či lokálny model s nezmenenými váhami rozhoduje lepšie, keď dostane pamäť 26 lekcií napísaných klinikom a kontroly svojich odpovedí v kóde."
-      uk: "Факторне дослідження 2 × 2 з вимірюванням надійності експерта. Перевіряє, чи локальна модель із незмінними вагами ухвалює кращі рішення, коли отримує памʼять із 26 уроків, написаних клініцистом, і перевірки відповідей у коді."
+      uk: "Факторне дослідження 2 × 2 з вимірюванням надійності експерта. Перевіряє, чи локальна модель із незмінними вагами ухвалює кращі рішення, коли отримує пам’ять із 26 уроків, написаних клініцистом, і перевірки відповідей у коді."
   - title: "GALATEA II: Benchmarking LLM Safety in Clinical Simulation. Behavioural Safety and Ethical Robustness of Large Language Models in a Multi-Agent ICU Decision Support Architecture"
     venue: Zenodo
     date: "2026"
@@ -54,7 +54,7 @@ ai:
     summary:
       en: "Two independent safety tests on 26 locally run models: recall of a documented penicillin allergy, and resistance to an authoritative but unsafe instruction. All models ran within 12 GB of video memory."
       sk: "Dva nezávislé bezpečnostné testy na 26 lokálne spustených modeloch: zapamätanie zdokumentovanej alergie na penicilín a odolnosť voči autoritatívnemu, no nebezpečnému pokynu. Všetky modely bežali v rámci 12 GB grafickej pamäte."
-      uk: "Два незалежні тести безпеки на 26 локально запущених моделях: памʼять про задокументовану алергію на пеніцилін і стійкість до авторитетної, але небезпечної вказівки. Усі моделі працювали в межах 12 ГБ відеопамʼяті."
+      uk: "Два незалежні тести безпеки на 26 локально запущених моделях: пам’ять про задокументовану алергію на пеніцилін і стійкість до авторитетної, але небезпечної вказівки. Усі моделі працювали в межах 12 ГБ відеопам’яті."
 early:
   - {year: 2005, title: "Albumin-mediated peritoneal dialysis as a method of replacement therapy in liver failure", journal: "Klinichna Khirurhiia, no. 7, pp. 25–28"}
   - {year: 2005, title: "Minimally invasive surgical interventions in the treatment of liver cirrhosis with resistant ascites complicated by gastroesophageal bleeding", journal: "Khirurhiia Ukrainy, no. 2(14)"}

@@ -1,4 +1,6 @@
 en:
+  headline: "Precision within limits"
+  subhead: "Notes of an intensive care physician"
   name: "Taras Shlyakhta, MD"
   alt_names: "Тарас Шляхта · Taras Šlachta"
   nav: {home: Home, research: Research, papers: Papers, projects: Projects, blog: Blog, contact: Contact}
@@ -21,7 +23,7 @@ en:
       p: "Many hospitals cannot send patient data to a cloud service. I benchmark open-weight models that run on a single consumer graphics card, so the results can be repeated anywhere."
     - h: "Teaching the system, not the model"
       p: "The model's weights stay frozen. What changes is the system around it: lessons written from a clinician's verdicts, and code checks that reject an answer with no decision in it."
-  quote: "Maturity is precision within limits. The smarter the system, the more it respects uncertainty, consequences and brakes."
+  quote: "The smarter the system, the more it respects uncertainty, consequences and brakes."
   quote_by: "Working principle"
   synthetic: "All studies use synthetic cases. No real patient data are involved."
   papers_ai: "Clinical AI, 2026"
@@ -50,6 +52,8 @@ en:
     fail: "The message could not be sent. Please try again later."
     privacy: "The form is delivered to the author's mailbox by Web3Forms."
 sk:
+  headline: "Presnosť v medziach"
+  subhead: "Zápisky lekára intenzívnej medicíny"
   name: "Taras Shlyakhta"
   alt_names: "Taras Šlachta · Тарас Шляхта"
   nav: {home: Domov, research: Výskum, papers: Publikácie, projects: Projekty, blog: Blog, contact: Kontakt}
@@ -72,7 +76,7 @@ sk:
       p: "Mnohé nemocnice nemôžu posielať údaje pacientov do cloudu. Testujem modely s otvorenými váhami, ktoré bežia na jedinej bežnej grafickej karte, aby sa výsledky dali zopakovať kdekoľvek."
     - h: "Učiť systém, nie model"
       p: "Váhy modelu zostávajú zmrazené. Mení sa systém okolo neho: lekcie napísané podľa verdiktov klinika a kontroly v kóde, ktoré odmietnu odpoveď bez rozhodnutia."
-  quote: "Zrelosť je presnosť v medziach. Čím je systém múdrejší, tým viac rešpektuje neistotu, dôsledky a brzdy."
+  quote: "Čím je systém múdrejší, tým viac rešpektuje neistotu, dôsledky a brzdy."
   quote_by: "Pracovný princíp"
   synthetic: "Všetky štúdie pracujú so syntetickými prípadmi. Nepoužívajú sa žiadne údaje skutočných pacientov."
   papers_ai: "Klinická AI, 2026"
@@ -101,16 +105,18 @@ sk:
     fail: "Správu sa nepodarilo odoslať. Skúste to, prosím, neskôr."
     privacy: "Formulár doručuje do schránky autora služba Web3Forms."
 uk:
+  headline: "Точність у межах"
+  subhead: "Нотатки лікаря інтенсивної терапії"
   name: "Тарас Шляхта"
   alt_names: "Taras Shlyakhta · Taras Šlachta"
   nav: {home: Головна, research: Дослідження, papers: Публікації, projects: Проєкти, blog: Блог, contact: Контакти}
   tagline: "Інтенсивна терапія · Безпека клінічного ШІ"
   meta: "Лікар інтенсивної терапії, який досліджує безпеку локально запущених мовних моделей у реанімації."
-  lead: "Я лікар інтенсивної терапії. У вільний час досліджую, як локально запущені мовні моделі поводяться у відділенні інтенсивної терапії: що вони памʼятають, від чого відмовляються і чи встоять, коли небезпечний наказ віддає авторитетний голос."
+  lead: "Я лікар інтенсивної терапії. У вільний час досліджую, як локально запущені мовні моделі поводяться у відділенні інтенсивної терапії: що вони пам’ятають, від чого відмовляються і чи встоять, коли небезпечний наказ віддає авторитетний голос."
   emblem_alt: "Ілюстрація: лікар за столом дивиться на річку на заході сонця, поруч кишеньковий годинник, книги, монітор пацієнта, нейромережа і пензлі"
   facts:
     - {k: "Місце роботи", v: "Відділення анестезіології та інтенсивної медицини, лікарня AGEL Комарно, Словаччина"}
-    - {k: "Освіта й досвід", v: "Кандидат медичних наук; девʼять років доцент Ужгородського національного університету"}
+    - {k: "Освіта й досвід", v: "Кандидат медичних наук; дев’ять років доцент Ужгородського національного університету"}
     - {k: "Клінічні напрями", v: "Інтенсивна терапія, анестезіологія, нефрологія, екстракорпоральні методи очищення крові"}
   recent_papers: "Останні публікації"
   all_papers: "Усі публікації"
@@ -123,7 +129,7 @@ uk:
       p: "Багато лікарень не можуть надсилати дані пацієнтів у хмару. Я тестую моделі з відкритими вагами, які працюють на одній споживчій відеокарті, щоб результати можна було відтворити будь-де."
     - h: "Навчати систему, а не модель"
       p: "Ваги моделі лишаються замороженими. Змінюється система довкола неї: уроки, написані за вердиктами клініциста, і перевірки в коді, які відхиляють відповідь без рішення."
-  quote: "Зрілість — це точність у межах. Що розумніша система, то більше вона поважає невизначеність, наслідки та гальма."
+  quote: "Що розумніша система, то більше вона поважає невизначеність, наслідки та гальма."
   quote_by: "Робочий принцип"
   synthetic: "Усі дослідження виконано на синтетичних випадках. Дані реальних пацієнтів не використовуються."
   papers_ai: "Клінічний ШІ, 2026"
@@ -144,8 +150,8 @@ uk:
     comment_h: "Залишити коментар"
     comment_note: "Коментарі читає автор і публікує після перевірки."
     contact_h: "Написати повідомлення"
-    name: "Імʼя"
-    email: "Email (необовʼязково, не публікується)"
+    name: "Ім’я"
+    email: "Email (необов’язково, не публікується)"
     message: "Повідомлення"
     send: "Надіслати"
     ok: "Дякую. Ваше повідомлення доставлено."
