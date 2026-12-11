@@ -6,7 +6,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title }} · Taras Shlyakhta{% elsif ref == "home" %}{{ t.headline }} · Taras Shlyakhta{% else %}{{ t.nav[ref] }} · Taras Shlyakhta{% endif %}</title>
+<title>{% if page.title %}{{ page.title }} · Taras Shlyakhta{% elsif ref == "home" %}{{ t.site_title }} · Taras Shlyakhta{% else %}{{ t.nav[ref] }} · Taras Shlyakhta{% endif %}</title>
 <meta name="description" content="{{ t.meta }}">
 {% for l in site.data.langs %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ site.url }}{{ l.prefix }}{{ path }}">
 {% endfor %}<link rel="icon" type="image/png" href="/favicon.png">
@@ -18,15 +18,13 @@
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{{ prefix }}/" aria-label="Taras Shlyakhta"><img src="/assets/logo.webp" width="240" height="197" alt=""></a>
-    <div class="lang" aria-label="Language">
-      {% for l in site.data.langs %}<a href="{{ l.prefix }}{{ path }}"{% if l.code == lang %} class="on" aria-current="true"{% endif %} hreflang="{{ l.code }}">{{ l.label }}</a>{% endfor %}
-    </div>
-  </div>
-  <div class="wrap">
     <nav class="tabs" aria-label="Sections">
       {% assign order = "home,research,papers,projects,blog,contact" | split: "," %}
       {% for key in order %}{% if key == "blog" and site.posts.size == 0 %}{% continue %}{% endif %}<a href="{{ prefix }}{{ site.data.paths[key] }}"{% if key == ref %} class="on" aria-current="page"{% endif %}>{{ t.nav[key] }}</a>{% endfor %}
     </nav>
+    <div class="lang" aria-label="Language">
+      {% for l in site.data.langs %}<a href="{{ l.prefix }}{{ path }}"{% if l.code == lang %} class="on" aria-current="true"{% endif %} hreflang="{{ l.code }}">{{ l.label }}</a>{% endfor %}
+    </div>
   </div>
 </header>
 <main>

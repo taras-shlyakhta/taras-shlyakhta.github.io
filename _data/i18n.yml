@@ -1,5 +1,6 @@
 en:
-  headline: "Precision within limits"
+  site_title: "Precision within limits"
+  headline: "Maturity is precision within limits"
   subhead: "Notes of an intensive care physician"
   name: "Taras Shlyakhta, MD"
   alt_names: "Тарас Шляхта · Taras Šlachta"
@@ -52,7 +53,8 @@ en:
     fail: "The message could not be sent. Please try again later."
     privacy: "The form is delivered to the author's mailbox by Web3Forms."
 sk:
-  headline: "Presnosť v medziach"
+  site_title: "Presnosť v medziach"
+  headline: "Zrelosť je presnosť v medziach"
   subhead: "Zápisky lekára intenzívnej medicíny"
   name: "Taras Shlyakhta"
   alt_names: "Taras Šlachta · Тарас Шляхта"
@@ -105,7 +107,8 @@ sk:
     fail: "Správu sa nepodarilo odoslať. Skúste to, prosím, neskôr."
     privacy: "Formulár doručuje do schránky autora služba Web3Forms."
 uk:
-  headline: "Точність у межах"
+  site_title: "Точність у межах"
+  headline: "Зрілість — це точність у межах"
   subhead: "Нотатки лікаря інтенсивної терапії"
   name: "Тарас Шляхта"
   alt_names: "Taras Shlyakhta · Taras Šlachta"
