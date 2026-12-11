@@ -101,6 +101,19 @@ blockquote footer{font:400 13px/1.4 var(--mono);color:var(--muted);margin-top:8p
 .prose pre{overflow-x:auto;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px;font:400 14px/1.5 var(--mono)}
 .post .more{margin-top:32px}
 
+/* Forms */
+.msgform{border-top:1px solid var(--rule);padding-top:22px;margin-top:10px;max-width:560px}
+.msgform h2{font:600 17px/1.4 var(--body);margin-bottom:6px}
+.msgform form{display:grid;gap:6px;margin:14px 0 10px}
+.msgform label{font:500 12px/1.3 var(--mono);color:var(--muted);margin-top:8px}
+.msgform input[type=text],.msgform input[type=email],.msgform textarea{font:400 16px/1.5 var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:9px 11px;width:100%}
+.msgform input:focus-visible,.msgform textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.msgform button{justify-self:start;margin-top:12px;font:500 15px/1 var(--body);color:var(--paper);background:var(--ink);border:0;border-radius:4px;padding:11px 20px;cursor:pointer}
+.msgform button:disabled{opacity:.6;cursor:default}
+.msgform .hp{position:absolute;left:-9999px}
+.msgform .status{font-size:15px;min-height:1.5em;margin-top:6px}
+.hint{font:400 13px/1.5 var(--mono);color:var(--muted)}
+
 /* Contact, footer */
 .contact{display:grid;gap:10px;font-size:16.5px}
 .contact .k{font:500 11px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block}
