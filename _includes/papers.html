@@ -1,0 +1,19 @@
+{%- include setup.html -%}
+<section class="sec first">
+  <div class="wrap grid">
+    <h1 class="label">{{ t.nav.papers }}</h1>
+    <div class="body">
+      <h2 class="grp">{{ t.papers_ai }}</h2>
+      <ol class="pubs">
+        {% for p in site.data.papers.ai %}{% include paper.html p=p %}{% endfor %}
+      </ol>
+      <h2 class="grp">{{ t.papers_early }}</h2>
+      <p>{{ t.papers_early_intro }}</p>
+      <ol class="early">
+        {% for e in site.data.papers.early %}<li><time>{{ e.year }}</time><div><span class="t">{{ e.title }}</span>{% if e.journal %}<span class="j">{{ e.journal }}</span>{% endif %}</div></li>
+        {% endfor %}
+      </ol>
+      <p>{{ t.papers_record }} <a href="https://orcid.org/0009-0002-4354-2128">ORCID</a>.</p>
+    </div>
+  </div>
+</section>

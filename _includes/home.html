@@ -1,0 +1,40 @@
+{%- include setup.html -%}
+<section class="hero">
+  <div class="wrap">
+    <div class="top2">
+      <div>
+        <div class="id">{{ t.tagline }}</div>
+        <h1>{{ t.name }}</h1>
+        <div class="alt">{{ t.alt_names }}</div>
+        <p class="lead">{{ t.lead }}</p>
+      </div>
+      <figure class="emblem"><img src="/assets/emblem.webp" width="960" height="770" alt="{{ t.emblem_alt }}"></figure>
+    </div>
+    <dl class="facts">
+      {% for f in t.facts %}<div><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>{% endfor %}
+      <div><dt>ORCID</dt><dd><a href="https://orcid.org/0009-0002-4354-2128">0009-0002-4354-2128</a></dd></div>
+    </dl>
+  </div>
+</section>
+{% if site.posts.size > 0 %}
+<section class="sec">
+  <div class="wrap grid">
+    <h2>{{ t.from_blog }}</h2>
+    <div class="body">
+      {% include postlist.html limit=3 %}
+      <p class="more"><a href="{{ prefix }}/blog/">{{ t.all_posts }} →</a></p>
+    </div>
+  </div>
+</section>
+{% endif %}
+<section class="sec">
+  <div class="wrap grid">
+    <h2>{{ t.recent_papers }}</h2>
+    <div class="body">
+      <ol class="pubs">
+        {% for p in site.data.papers.ai limit: 3 %}{% include paper.html p=p %}{% endfor %}
+      </ol>
+      <p class="more"><a href="{{ prefix }}/papers/">{{ t.all_papers }} →</a></p>
+    </div>
+  </div>
+</section>

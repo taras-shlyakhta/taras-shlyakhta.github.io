@@ -1,0 +1,13 @@
+{%- include setup.html -%}
+<section class="sec first">
+  <div class="wrap grid">
+    <h1 class="label">{{ t.nav.research }}</h1>
+    <div class="body">
+      <div class="dirs">
+        {% for d in t.directions %}<div><h3>{{ d.h }}</h3><p>{{ d.p }}</p></div>{% endfor %}
+      </div>
+      <blockquote>{{ t.quote }}<footer>{{ t.quote_by }}</footer></blockquote>
+      <p>{{ t.synthetic }}</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,9 @@
+{%- include setup.html -%}
+<section class="sec first">
+  <div class="wrap grid">
+    <h1 class="label">{{ t.nav.blog }}</h1>
+    <div class="body">
+      {% if site.posts.size > 0 %}{% include postlist.html limit=200 %}{% else %}<p>{{ t.no_posts }}</p>{% endif %}
+    </div>
+  </div>
+</section>

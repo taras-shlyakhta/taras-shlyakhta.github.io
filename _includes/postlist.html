@@ -1,0 +1,5 @@
+<div class="notes">
+{% for post in site.posts limit: include.limit %}{% assign PL = site.data.langs | where: "code", post.lang | first %}
+  <div class="note"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y-%m-%d" }}</time><div><h3><a href="{{ post.url }}">{{ post.title }}</a> <span class="badge">{{ PL.label }}</span></h3><p>{{ post.excerpt | strip_html | truncate: 220 }}</p></div></div>
+{% endfor %}
+</div>

@@ -1,0 +1,21 @@
+{%- include setup.html -%}
+<section class="sec first">
+  <div class="wrap grid">
+    <h1 class="label">{{ t.nav.projects }}</h1>
+    <div class="body">
+      <div class="proj">
+        <h3>GALATEA</h3>
+        <p>{{ t.galatea }}</p>
+      </div>
+      <div class="proj">
+        <h3>Galatea Unleashed</h3>
+        <p>{{ t.unleashed }}</p>
+        <p class="sub">{{ t.project_papers }}</p>
+        <ul class="plist">
+          {% assign up = site.data.papers.ai | where: "project", "unleashed" %}{% for p in up %}<li><a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

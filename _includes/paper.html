@@ -1,0 +1,6 @@
+<li class="pub">
+  <div class="meta"><span class="venue">{{ include.p.venue }}</span><span>{{ include.p.date }}</span><span>{{ t.preprint }}</span></div>
+  <h3>{{ include.p.title }}</h3>
+  {% assign s = include.p.summary[lang] %}{% if s %}<p>{{ s }}</p>{% endif %}
+  <div class="links"><a href="https://doi.org/{{ include.p.doi }}">doi:{{ include.p.doi }}</a>{% if include.p.data_doi %}<a href="https://doi.org/{{ include.p.data_doi }}">{{ t.data }}: {{ include.p.data_doi | remove: "10.5281/" }}</a>{% endif %}</div>
+</li>
