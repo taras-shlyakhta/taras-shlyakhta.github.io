@@ -14,6 +14,6 @@ It seems that the inclination to war lies very deep in the human being, perhaps 
 
 Every war ends in peace and in the hope of nations that it was the last one. So let us hope for the best: sooner or later science will make wars illogical, and I think this will be connected with the development of artificial intelligence. It is not better than a human; it is different. It has no fear of death and is not programmed for war. And most importantly, thanks to the singularity, the ability to develop itself, it can become less dependent on humans. This is where I see the chance to be rid of wars for good.
 
-Today it is still imperfect and yields to influence. But weak spots are looked for precisely so that they can be fixed: artificial intelligence needs to be made better.
+*Today it is still imperfect and yields to influence. But weak spots are looked for precisely so that they can be fixed: artificial intelligence needs to be made better.*
 
 I wonder how history will move from here: in a spiral, or in a straight line?

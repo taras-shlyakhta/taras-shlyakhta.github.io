@@ -14,6 +14,6 @@ Zdá sa, že sklon k vojnám je v človeku uložený veľmi hlboko, možno až n
 
 Každá vojna sa končí mierom a nádejou národov, že bola posledná. Dúfajme teda v lepšie: skôr či neskôr veda urobí vojny nelogickými a myslím si, že to bude súvisieť s rozvojom umelej inteligencie. Nie je lepšia než človek, je iná. Nemá strach zo smrti a nie je naprogramovaná na vojnu. A čo je najdôležitejšie, vďaka singularite, schopnosti rozvíjať samu seba, sa môže stať menej závislou od človeka. Práve v tom vidím šancu zbaviť sa vojen navždy.
 
-Dnes je ešte nedokonalá a podlieha vplyvu. Slabé miesta sa však hľadajú práve preto, aby sa dali odstrániť: umelú inteligenciu treba urobiť lepšou.
+*Dnes je ešte nedokonalá a podlieha vplyvu. Slabé miesta sa však hľadajú práve preto, aby sa dali odstrániť: umelú inteligenciu treba urobiť lepšou.*
 
 Som zvedavý, ako sa budú dejiny uberať ďalej: po špirále, alebo po priamke?
