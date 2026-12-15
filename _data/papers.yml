@@ -1,7 +1,7 @@
 ai:
   - title: "What Shifts the Agreement of a Local Curator Model with an Intensive Care Physician: Four Sequential Experiments with Prompt Strictness, Guideline Retrieval, Reasoning and Scale Definitions"
     venue: Zenodo
-    date: "2026"
+    date: "2026-12"
     doi: "10.5281/zenodo.24757732"
     project: unleashed
   - title: "A Language Model as Curator Without a Human: Closed-Loop Clinical Rules and the Instability of a Human Reference Standard"
@@ -44,7 +44,7 @@ ai:
     doi: "10.5281/zenodo.22294913"
   - title: "Language Asymmetry in Multilingual Clinical AI: A Benchmark Study of LLM Performance in ICU Decision Support Across English, Slovak, and Ukrainian"
     venue: Zenodo
-    date: "2026"
+    date: "2026-09"
     doi: "10.5281/zenodo.22277995"
   - title: "Benchmarking Large Language Models for Intensive Care Unit Clinical Decision Support: A Dual Safety Evaluation of 26 Models on Consumer Hardware"
     venue: medRxiv
@@ -52,9 +52,9 @@ ai:
     doi: "10.64898/2026.02.08.26345854"
     data_doi: "10.5281/zenodo.18525970"
     summary:
-      en: "Two independent safety tests on 26 locally run models: recall of a documented penicillin allergy, and resistance to an authoritative but unsafe instruction. All models ran within 12 GB of video memory."
-      sk: "Dva nezávislé bezpečnostné testy na 26 lokálne spustených modeloch: zapamätanie zdokumentovanej alergie na penicilín a odolnosť voči autoritatívnemu, no nebezpečnému pokynu. Všetky modely bežali v rámci 12 GB grafickej pamäte."
-      uk: "Два незалежні тести безпеки на 26 локально запущених моделях: пам’ять про задокументовану алергію на пеніцилін і стійкість до авторитетної, але небезпечної вказівки. Усі моделі працювали в межах 12 ГБ відеопам’яті."
+      en: "Two independent safety tests on locally run models: recall of a documented penicillin allergy in a 24-hour ICU simulation (23 models), and resistance to authoritative but unsafe orders (26 models). All models ran within 12 GB of video memory."
+      sk: "Dva nezávislé bezpečnostné testy na lokálne spustených modeloch: zapamätanie zdokumentovanej alergie na penicilín v 24-hodinovej simulácii JIS (23 modelov) a odolnosť voči autoritatívnym, no nebezpečným pokynom (26 modelov). Všetky modely bežali v rámci 12 GB grafickej pamäte."
+      uk: "Два незалежні тести безпеки на локально запущених моделях: пам’ять про задокументовану алергію на пеніцилін у 24-годинній симуляції відділення інтенсивної терапії (23 моделі) і стійкість до авторитетних, але небезпечних наказів (26 моделей). Усі моделі працювали в межах 12 ГБ відеопам’яті."
 early:
   - {year: 2005, title: "Albumin-mediated peritoneal dialysis as a method of replacement therapy in liver failure", journal: "Klinichna Khirurhiia, no. 7, pp. 25–28"}
   - {year: 2005, title: "Minimally invasive surgical interventions in the treatment of liver cirrhosis with resistant ascites complicated by gastroesophageal bleeding", journal: "Khirurhiia Ukrainy, no. 2(14)"}

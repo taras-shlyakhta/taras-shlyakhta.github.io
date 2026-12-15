@@ -3,11 +3,13 @@
   <div class="wrap grid">
     <h1 class="label">{{ t.nav.research }}</h1>
     <div class="body">
+      <p class="rintro">{{ t.research_intro }}</p>
       <div class="dirs">
         {% for d in t.directions %}<div><h3>{{ d.h }}</h3><p>{{ d.p }}</p></div>{% endfor %}
       </div>
+      {% capture plink %}<a href="{{ prefix }}/papers/">{{ t.research_more_link }}</a>{% endcapture %}
+      <p>{{ t.research_more | replace: t.research_more_link, plink }}</p>
       <blockquote>{{ t.quote }}<footer>{{ t.quote_by }}</footer></blockquote>
-      <p>{{ t.synthetic }}</p>
     </div>
   </div>
 </section>
