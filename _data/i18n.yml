@@ -18,7 +18,7 @@ en:
   from_blog: "From the blog"
   all_posts: "All posts"
   directions:
-    - h: "Behavioural safety of language models at the bedside"
+    - h: "Behavioural safety of language models in simulated intensive care"
       p: "Long simulated ICU stays with built-in traps: a documented allergy, conflicting data, a deteriorating patient, and an authoritative order that should be refused. The question is whether the model keeps the patient safe, and why it fails when it does not."
     - h: "Offline models on ordinary hardware"
       p: "Many hospitals cannot send patient data to a cloud service. I benchmark open-weight models that run on a single consumer graphics card, so the results can be repeated anywhere."
@@ -74,7 +74,7 @@ sk:
   from_blog: "Z blogu"
   all_posts: "Všetky príspevky"
   directions:
-    - h: "Bezpečnosť správania jazykových modelov pri lôžku pacienta"
+    - h: "Bezpečnosť správania jazykových modelov v simulovanej intenzívnej medicíne"
       p: "Dlhé simulované pobyty na JIS so zabudovanými pascami: zdokumentovaná alergia, protirečivé údaje, zhoršujúci sa pacient a autoritatívny pokyn, ktorý treba odmietnuť. Otázka znie, či model udrží pacienta v bezpečí a prečo zlyhá, keď sa mu to nepodarí."
     - h: "Offline modely na bežnom hardvéri"
       p: "Mnohé nemocnice nemôžu posielať údaje pacientov do cloudu. Testujem modely s otvorenými váhami, ktoré bežia na jedinej bežnej grafickej karte, aby sa výsledky dali zopakovať kdekoľvek."
@@ -130,7 +130,7 @@ uk:
   from_blog: "З блогу"
   all_posts: "Усі записи"
   directions:
-    - h: "Поведінкова безпека мовних моделей біля ліжка пацієнта"
+    - h: "Поведінкова безпека мовних моделей у змодельованій інтенсивній терапії"
       p: "Тривалі змодельовані перебування у відділенні інтенсивної терапії з вбудованими пастками: задокументована алергія, суперечливі дані, погіршення стану пацієнта й авторитетний наказ, який слід відхилити. Питання в тому, чи вбереже модель пацієнта і чому вона помиляється, коли не вберігає."
     - h: "Офлайн-моделі на звичайному обладнанні"
       p: "Багато лікарень не можуть надсилати дані пацієнтів у хмару. Я тестую моделі з відкритими вагами, які працюють на одній споживчій відеокарті, щоб результати можна було відтворити будь-де."
