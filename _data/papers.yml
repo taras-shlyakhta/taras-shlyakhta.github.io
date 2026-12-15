@@ -59,8 +59,8 @@ cited:
   - authors: "Kipmutai K., Nyale D., Rotich S. K."
     year: 2026
     title: "Deploying Medical Large Language Models on Consumer-Grade Hardware: A Scoping Review of Quantization, Parameter-Efficient Fine-Tuning, and Inference Latency"
-    venue: "African Journal of Education Science and Technology, vol. 8, no. 4"
-    url: "https://www.researchgate.net/publication/417015328_Deploying_Medical_Large_Language_Models_on_Consumer-Grade_Hardware_A_Scoping_Review_of_Quantization_Parameter-Efficient_Fine-Tuning_and_Inference_Latency"
+    venue: "African Journal of Education Science and Technology, vol. 8, no. 4, pp. 243–254"
+    url: "https://ajest.org/index.php/ajest/article/view/1037"
     note:
       en: "A scoping review of eight studies on running medical language models on consumer hardware. It includes the dual safety benchmark and recommends that safety testing of this kind accompany every feasibility study or accuracy benchmark."
       sk: "Prehľadová štúdia ôsmich prác o prevádzke medicínskych jazykových modelov na bežnom hardvéri. Zahŕňa aj dvojitý bezpečnostný test a odporúča, aby takéto testovanie bezpečnosti sprevádzalo každú štúdiu uskutočniteľnosti či porovnanie presnosti."
