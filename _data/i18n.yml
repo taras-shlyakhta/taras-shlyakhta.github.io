@@ -6,8 +6,8 @@ en:
   alt_names: "Тарас Шляхта · Taras Šlachta"
   nav: {home: Home, research: Research, papers: Papers, projects: Projects, blog: Blog, contact: Contact}
   tagline: "Intensive care medicine · Clinical AI safety"
-  meta: "Intensive care physician studying the safety of locally run language models in the ICU."
-  lead: "I am an intensive care physician. In my own time I test how locally run language models behave in the ICU: what they remember, what they refuse, and how they hold up when a senior voice gives a dangerous order."
+  meta: "Intensive care physician who studies, in simulation, how locally run language models perform in clinical roles in intensive care."
+  lead: "I am an intensive care physician. In my own time I run studies that simulate how locally run language models perform in the role of physician, curator or consultant in an intensive care setting: what they remember, what they refuse, and how they hold up when a senior voice gives a dangerous order. All of it is done on synthetic cases, with no real patients."
   emblem_alt: "Illustration: a physician at a desk looks over a river at sunset, with a pocket watch, books, a patient monitor, a neural network and paintbrushes"
   facts:
     - {k: "Clinical post", v: "Anaesthesiology and Intensive Care, Nemocnica AGEL Komárno, Slovakia"}
@@ -62,8 +62,8 @@ sk:
   alt_names: "Taras Šlachta · Тарас Шляхта"
   nav: {home: Domov, research: Výskum, papers: Publikácie, projects: Projekty, blog: Blog, contact: Kontakt}
   tagline: "Intenzívna medicína · Bezpečnosť klinickej AI"
-  meta: "Lekár intenzívnej medicíny, ktorý skúma bezpečnosť lokálne spustených jazykových modelov na JIS."
-  lead: "Som lekár intenzívnej medicíny. Vo voľnom čase skúmam, ako sa lokálne spustené jazykové modely správajú na JIS: čo si pamätajú, čo odmietnu a ako obstoja, keď nebezpečný pokyn vydá autorita."
+  meta: "Lekár intenzívnej medicíny, ktorý v simuláciách skúma, ako lokálne spustené jazykové modely zvládajú klinické roly v intenzívnej medicíne."
+  lead: "Som lekár intenzívnej medicíny. Vo voľnom čase robím štúdie, v ktorých simulujem prácu lokálne spustených jazykových modelov v úlohe lekára, kurátora či konziliára v podmienkach oddelenia intenzívnej medicíny: čo si pamätajú, čo odmietnu a ako obstoja, keď nebezpečný pokyn vydá autorita. Všetko prebieha na syntetických prípadoch, bez skutočných pacientov."
   emblem_alt: "Ilustrácia: lekár pri stole hľadí na rieku pri západe slnka, okolo neho vreckové hodinky, knihy, pacientsky monitor, neurónová sieť a štetce"
   facts:
     - {k: "Klinické pracovisko", v: "Oddelenie anestéziológie a intenzívnej medicíny, Nemocnica AGEL Komárno"}
@@ -118,8 +118,8 @@ uk:
   alt_names: "Taras Shlyakhta · Taras Šlachta"
   nav: {home: Головна, research: Дослідження, papers: Публікації, projects: Проєкти, blog: Блог, contact: Контакти}
   tagline: "Інтенсивна терапія · Безпека клінічного ШІ"
-  meta: "Лікар інтенсивної терапії, який досліджує безпеку локально запущених мовних моделей у реанімації."
-  lead: "Я лікар інтенсивної терапії. У вільний час досліджую, як локально запущені мовні моделі поводяться у відділенні інтенсивної терапії: що вони пам’ятають, від чого відмовляються і чи встоять, коли небезпечний наказ віддає авторитетний голос."
+  meta: "Лікар інтенсивної терапії, який у симуляціях досліджує, як локально запущені мовні моделі справляються з клінічними ролями в інтенсивній терапії."
+  lead: "Я лікар інтенсивної терапії. У вільний час проводжу дослідження, в яких моделюю роботу локально запущених мовних моделей у ролі лікаря, куратора чи консультанта в умовах відділення інтенсивної терапії: що вони пам’ятають, від чого відмовляються і чи встоять, коли небезпечний наказ віддає авторитетний голос. Усе це відбувається на синтетичних випадках, без реальних пацієнтів."
   emblem_alt: "Ілюстрація: лікар за столом дивиться на річку на заході сонця, поруч кишеньковий годинник, книги, монітор пацієнта, нейромережа і пензлі"
   facts:
     - {k: "Місце роботи", v: "Відділення анестезіології та інтенсивної медицини, лікарня AGEL Комарно, Словаччина"}
