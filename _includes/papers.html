@@ -7,6 +7,11 @@
       <ol class="pubs">
         {% for p in site.data.papers.ai %}{% include paper.html p=p %}{% endfor %}
       </ol>
+      {% if site.data.papers.cited %}<h2 class="grp">{{ t.papers_cited }}</h2>
+      <ol class="early cited">
+        {% for c in site.data.papers.cited %}<li><time>{{ c.year }}</time><div><span class="t"><a href="{{ c.url }}">{{ c.title }}</a></span><span class="j">{{ c.authors }} · {{ c.venue }}</span>{% assign n = c.note[lang] %}{% if n %}<span class="j">{{ n }}</span>{% endif %}</div></li>
+        {% endfor %}
+      </ol>{% endif %}
       <h2 class="grp">{{ t.papers_early }}</h2>
       <p>{{ t.papers_early_intro }}</p>
       <ol class="early">

@@ -86,6 +86,26 @@ collections:
                   - {label: English, name: en, widget: text, required: false}
                   - {label: Slovenčina, name: sk, widget: text, required: false}
                   - {label: Українська, name: uk, widget: text, required: false}
+          - label: Хто посилається на ці роботи
+            label_singular: посилання
+            name: cited
+            widget: list
+            required: false
+            summary: "{{year}} · {{title}}"
+            fields:
+              - {label: Автори, name: authors, widget: string}
+              - {label: Рік, name: year, widget: number, value_type: int}
+              - {label: Назва, name: title, widget: string}
+              - {label: Журнал, name: venue, widget: string}
+              - {label: Посилання, name: url, widget: string}
+              - label: Короткий опис
+                name: note
+                widget: object
+                required: false
+                fields:
+                  - {label: English, name: en, widget: text, required: false}
+                  - {label: Slovenčina, name: sk, widget: text, required: false}
+                  - {label: Українська, name: uk, widget: text, required: false}
           - label: Ранні клінічні роботи
             label_singular: робота
             name: early

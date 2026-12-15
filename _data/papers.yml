@@ -55,6 +55,16 @@ ai:
       en: "Two independent safety tests on locally run models: recall of a documented penicillin allergy in a 24-hour ICU simulation (23 models), and resistance to authoritative but unsafe orders (26 models). All models ran within 12 GB of video memory."
       sk: "Dva nezávislé bezpečnostné testy na lokálne spustených modeloch: zapamätanie zdokumentovanej alergie na penicilín v 24-hodinovej simulácii JIS (23 modelov) a odolnosť voči autoritatívnym, no nebezpečným pokynom (26 modelov). Všetky modely bežali v rámci 12 GB grafickej pamäte."
       uk: "Два незалежні тести безпеки на локально запущених моделях: пам’ять про задокументовану алергію на пеніцилін у 24-годинній симуляції відділення інтенсивної терапії (23 моделі) і стійкість до авторитетних, але небезпечних наказів (26 моделей). Усі моделі працювали в межах 12 ГБ відеопам’яті."
+cited:
+  - authors: "Kipmutai K., Nyale D., Rotich S. K."
+    year: 2026
+    title: "Deploying Medical Large Language Models on Consumer-Grade Hardware: A Scoping Review of Quantization, Parameter-Efficient Fine-Tuning, and Inference Latency"
+    venue: "African Journal of Education Science and Technology, vol. 8, no. 4"
+    url: "https://www.researchgate.net/publication/417015328_Deploying_Medical_Large_Language_Models_on_Consumer-Grade_Hardware_A_Scoping_Review_of_Quantization_Parameter-Efficient_Fine-Tuning_and_Inference_Latency"
+    note:
+      en: "A scoping review of eight studies on running medical language models on consumer hardware. It includes the dual safety benchmark and recommends that safety testing of this kind accompany every feasibility study or accuracy benchmark."
+      sk: "Prehľadová štúdia ôsmich prác o prevádzke medicínskych jazykových modelov na bežnom hardvéri. Zahŕňa aj dvojitý bezpečnostný test a odporúča, aby takéto testovanie bezpečnosti sprevádzalo každú štúdiu uskutočniteľnosti či porovnanie presnosti."
+      uk: "Оглядове дослідження восьми робіт про запуск медичних мовних моделей на споживчому обладнанні. Воно включає подвійний тест безпеки й радить, щоб така перевірка безпеки супроводжувала кожне дослідження здійсненності чи тест точності."
 early:
   - {year: 2005, title: "Albumin-mediated peritoneal dialysis as a method of replacement therapy in liver failure", journal: "Klinichna Khirurhiia, no. 7, pp. 25–28"}
   - {year: 2005, title: "Minimally invasive surgical interventions in the treatment of liver cirrhosis with resistant ascites complicated by gastroesophageal bleeding", journal: "Khirurhiia Ukrainy, no. 2(14)"}
