@@ -50,6 +50,18 @@ collections:
           - {label: англійської, value: en}
           - {label: словацької, value: sk}
         hint: "Заповнюй лише в перекладах. В оригіналі лиши порожнім."
+      - label: Рубрика «Погляд співрозмовника»
+        name: voice
+        widget: select
+        required: false
+        options:
+          - {label: Claude, value: claude}
+        hint: "Заповнюй лише для дописів, які написав Claude. У власних записах лиши порожнім."
+      - label: Версія моделі
+        name: model
+        widget: string
+        required: false
+        hint: "Лише для рубрики, наприклад: Fable 5.2"
       - label: Текст
         name: body
         widget: markdown

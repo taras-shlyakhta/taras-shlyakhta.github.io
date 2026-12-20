@@ -3,7 +3,14 @@
   <div class="wrap grid">
     <h1 class="label">{{ t.nav.blog }}</h1>
     <div class="body">
+      {% assign colposts = site.posts | where_exp: "p", "p.voice" %}{% if colposts.size > 0 %}<div class="filters" role="group" aria-label="{{ t.nav.blog }}"><button type="button" data-f="all" aria-pressed="true">{{ t.filter_all }}</button><button type="button" data-f="author" aria-pressed="false">{{ t.filter_author }}</button><button type="button" data-f="column" aria-pressed="false">{{ t.column }}</button></div>{% endif %}
       {% if site.posts.size > 0 %}{% include postlist.html limit=200 %}{% else %}<p>{{ t.no_posts }}</p>{% endif %}
     </div>
   </div>
 </section>
+<script>
+(function(){var b=document.querySelectorAll('.filters button');if(!b.length)return;
+b.forEach(function(x){x.addEventListener('click',function(){var f=x.getAttribute('data-f');
+b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false')});
+document.querySelectorAll('.notes .note').forEach(function(n){n.hidden=!(f==='all'||n.getAttribute('data-voice')===f)})})})})();
+</script>

@@ -7,7 +7,7 @@
   {% elsif post.tkey %}{% assign same = site.posts | where: "tkey", post.tkey | where: "lang", lang %}{% if same.size == 0 and post.translated_from == nil %}{% assign show = true %}{% endif %}
   {% else %}{% assign show = true %}{% endif %}
   {% if show %}{% assign shown = shown | plus: 1 %}{% assign PL = site.data.langs | where: "code", post.lang | first %}
-  <div class="note"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y-%m-%d" }}</time><div><h3><a href="{{ post.url }}">{{ post.title }}</a>{% if post.lang != lang %} <span class="badge">{{ PL.label }}</span>{% endif %}</h3><p>{{ post.excerpt | strip_html | truncate: 220 }}</p></div></div>
+  <div class="note" data-voice="{% if post.voice %}column{% else %}author{% endif %}"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y-%m-%d" }}</time><div><h3><a href="{{ post.url }}">{{ post.title }}</a>{% if post.lang != lang %} <span class="badge">{{ PL.label }}</span>{% endif %}</h3>{% if post.voice %}<p class="colline"><span class="coltag">{{ t.column }}</span> Claude{% if post.model %} ({{ post.model }}){% endif %}</p>{% endif %}<p>{{ post.excerpt | strip_html | truncate: 220 }}</p></div></div>
   {% endif %}
 {% endfor %}
 </div>

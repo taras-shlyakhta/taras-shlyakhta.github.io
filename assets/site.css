@@ -92,6 +92,13 @@ blockquote footer{font:400 13px/1.4 var(--mono);color:var(--muted);margin-top:8p
 .note p{font-size:15.5px;color:var(--muted)}
 .badge{font:500 11px/1 var(--mono);color:var(--muted);border:1px solid var(--rule);border-radius:3px;padding:2px 5px;vertical-align:middle}
 @media (max-width:480px){.note{grid-template-columns:1fr}}
+.coltag{font:500 11px/1 var(--mono);color:var(--accent);border:1px solid var(--accent);border-radius:3px;padding:2px 5px;vertical-align:middle;margin-right:4px;white-space:nowrap}
+.note .colline{font:400 13px/1.6 var(--mono);color:var(--muted);margin:2px 0 4px}
+.colnote{font-size:13px;line-height:1.55;color:var(--muted);max-width:65ch;margin:-12px 0 24px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.filters button{font:500 13px/1 var(--body);color:var(--muted);background:none;border:1px solid var(--rule);border-radius:4px;padding:7px 12px;cursor:pointer}
+.filters button[aria-pressed="true"]{color:var(--ink);border-color:var(--ink)}
+.note[hidden]{display:none}
 .post{padding:44px 0}
 .post h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:6px 0 24px}
 .prose{display:flex;flex-direction:column;gap:18px}
