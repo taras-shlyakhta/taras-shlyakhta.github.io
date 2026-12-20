@@ -66,6 +66,7 @@ cited:
       sk: "Prehľadová štúdia ôsmich prác o prevádzke medicínskych jazykových modelov na bežnom hardvéri. Zahŕňa aj dvojitý bezpečnostný test a odporúča, aby takéto testovanie bezpečnosti sprevádzalo každú štúdiu uskutočniteľnosti či porovnanie presnosti."
       uk: "Оглядове дослідження восьми робіт про запуск медичних мовних моделей на споживчому обладнанні. Воно включає подвійний тест безпеки й радить, щоб така перевірка безпеки супроводжувала кожне дослідження здійсненності чи тест точності."
 early:
+  - {year: 2007, title: "Extracorporeal methods of treating liver failure", journal: "Book, ISBN 966-7400-69-7"}
   - {year: 2005, title: "Albumin-mediated peritoneal dialysis as a method of replacement therapy in liver failure", journal: "Klinichna Khirurhiia, no. 7, pp. 25–28"}
   - {year: 2005, title: "Minimally invasive surgical interventions in the treatment of liver cirrhosis with resistant ascites complicated by gastroesophageal bleeding", journal: "Khirurhiia Ukrainy, no. 2(14)"}
   - {year: 2005, title: "Albumin peritoneal dialysis as a method of comprehensive treatment for liver failure"}
