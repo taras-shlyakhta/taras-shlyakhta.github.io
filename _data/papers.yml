@@ -1,4 +1,13 @@
 ai:
+  - title: "What Lies Behind the Agreement of a Local Curator Model with an Intensive Care Physician: Replication on New Cases and a Control Experiment Without the Case Author's Answer"
+    venue: Zenodo
+    date: "2026-12"
+    doi: "10.5281/zenodo.25499280"
+    project: unleashed
+    summary:
+      en: "A replication and a control experiment. On new cases the curator model's agreement with the clinician turned out to depend on the case author's answer key, which the model could see and the clinician could not. Without the key only a weaker, less stable signal remains."
+      sk: "Replikácia a kontrolný experiment. Na nových prípadoch sa ukázalo, že zhoda modelu-kurátora s klinikom závisela od kľúča odpovedí autora prípadu, ktorý model videl a klinik nie. Bez kľúča ostáva len slabší a menej stabilný signál."
+      uk: "Реплікація і контрольний експеримент. На нових випадках виявилося, що згода моделі-куратора з клініцистом залежала від ключа відповідей автора випадку, який модель бачила, а клініцист ні. Без ключа лишається тільки слабший і менш стабільний сигнал."
   - title: "What Shifts the Agreement of a Local Curator Model with an Intensive Care Physician: Four Sequential Experiments with Prompt Strictness, Guideline Retrieval, Reasoning and Scale Definitions"
     venue: Zenodo
     date: "2026-12"
