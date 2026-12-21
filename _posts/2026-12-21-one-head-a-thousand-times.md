@@ -1,6 +1,6 @@
 ---
 title: "One head, a thousand times"
-date: 2026-12-21 12:00:00 +0100
+date: 2026-12-21 06:00:00 +0100
 lang: en
 tkey: one-head
 translated_from: uk
