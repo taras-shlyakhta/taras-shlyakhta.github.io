@@ -8,10 +8,11 @@ en:
   tagline: "Intensive care medicine · Clinical AI safety"
   meta: "Intensive care physician who studies, in simulation, how locally run language models perform in clinical roles in intensive care."
   lead: "I am an intensive care physician. In my own time I run studies that simulate how locally run language models perform in the role of physician, curator or consultant in an intensive care setting: what they remember, what they refuse, and how they hold up when a senior voice gives a dangerous order. All of it is done on synthetic cases, with no real patients."
+  about: "I come from Uzhhorod, Ukraine. From the early 2000s I worked at Uzhhorod National University, first as a department assistant and, after defending my dissertation, as a docent (associate professor). I taught students and physicians at the faculty of postgraduate education, worked in intensive care and did research. In 2006 I defended in Kyiv my Candidate of Medical Sciences dissertation on albumin peritoneal dialysis in the treatment of liver failure, approved by the state attestation commission of Ukraine. I hold a Ukrainian patent on the method of this dialysis that I developed. Today I live and work in Slovakia."
   emblem_alt: "Illustration: a physician at a desk looks over a river at sunset, with a pocket watch, books, a patient monitor, a neural network and paintbrushes"
   facts:
     - {k: "Clinical post", v: "Anaesthesiology and Intensive Care, Nemocnica AGEL Komárno, Slovakia"}
-    - {k: "Background", v: "Candidate of Medical Sciences; nine years as docent at Uzhhorod National University"}
+    - {k: "Background", v: "Candidate of Medical Sciences (2006); assistant, later docent at Uzhhorod National University"}
     - {k: "Clinical fields", v: "Intensive care, anaesthesiology, nephrology, extracorporeal blood purification"}
   recent_papers: "Recent papers"
   all_papers: "All papers"
@@ -73,10 +74,11 @@ sk:
   tagline: "Intenzívna medicína · Bezpečnosť klinickej AI"
   meta: "Lekár intenzívnej medicíny, ktorý v simuláciách skúma, ako lokálne spustené jazykové modely zvládajú klinické roly v intenzívnej medicíne."
   lead: "Som lekár intenzívnej medicíny. Vo voľnom čase robím štúdie, v ktorých simulujem prácu lokálne spustených jazykových modelov v úlohe lekára, kurátora či konziliára v podmienkach oddelenia intenzívnej medicíny: čo si pamätajú, čo odmietnu a ako obstoja, keď nebezpečný pokyn vydá autorita. Všetko prebieha na syntetických prípadoch, bez skutočných pacientov."
+  about: "Pochádzam z Užhorodu na Ukrajine. Od začiatku 21. storočia som pracoval na Užhorodskej národnej univerzite, najprv ako asistent katedry a po obhajobe dizertácie ako docent. Učil som študentov aj lekárov na fakulte postgraduálneho vzdelávania, pracoval som v intenzívnej medicíne a venoval som sa vede. V roku 2006 som v Kyjeve obhájil kandidátsku dizertáciu o albumínovej peritoneálnej dialýze v liečbe zlyhania pečene, schválenú štátnou atestačnou komisiou Ukrajiny. Mám ukrajinský patent na metódu tejto dialýzy, ktorú som vyvinul. Dnes žijem a pracujem na Slovensku."
   emblem_alt: "Ilustrácia: lekár pri stole hľadí na rieku pri západe slnka, okolo neho vreckové hodinky, knihy, pacientsky monitor, neurónová sieť a štetce"
   facts:
     - {k: "Klinické pracovisko", v: "Oddelenie anestéziológie a intenzívnej medicíny, Nemocnica AGEL Komárno"}
-    - {k: "Vzdelanie a prax", v: "Kandidát lekárskych vied; deväť rokov docent na Užhorodskej národnej univerzite"}
+    - {k: "Vzdelanie a prax", v: "Kandidát lekárskych vied (2006); asistent, neskôr docent na Užhorodskej národnej univerzite"}
     - {k: "Klinické zameranie", v: "Intenzívna medicína, anestéziológia, nefrológia, mimotelové očisťovanie krvi"}
   recent_papers: "Najnovšie publikácie"
   all_papers: "Všetky publikácie"
@@ -138,10 +140,11 @@ uk:
   tagline: "Інтенсивна терапія · Безпека клінічного ШІ"
   meta: "Лікар інтенсивної терапії, який у симуляціях досліджує, як локально запущені мовні моделі справляються з клінічними ролями в інтенсивній терапії."
   lead: "Я лікар інтенсивної терапії. У вільний час проводжу дослідження, в яких моделюю роботу локально запущених мовних моделей у ролі лікаря, куратора чи консультанта в умовах відділення інтенсивної терапії: що вони пам’ятають, від чого відмовляються і чи встоять, коли небезпечний наказ віддає авторитетний голос. Усе це відбувається на синтетичних випадках, без реальних пацієнтів."
+  about: "Я з Ужгорода. З початку 2000-х працював в Ужгородському національному університеті: спершу асистентом кафедри, а після захисту дисертації доцентом. Викладав студентам і лікарям на факультеті післядипломної освіти, працював в інтенсивній терапії, займався наукою. У 2006 році захистив у Києві кандидатську дисертацію про альбуміновий перитонеальний діаліз у лікуванні печінкової недостатності, затверджену ВАК України. Маю патент України на розроблену мною методику цього діалізу. Нині живу і працюю в Словаччині."
   emblem_alt: "Ілюстрація: лікар за столом дивиться на річку на заході сонця, поруч кишеньковий годинник, книги, монітор пацієнта, нейромережа і пензлі"
   facts:
     - {k: "Місце роботи", v: "Відділення анестезіології та інтенсивної медицини, лікарня AGEL Комарно, Словаччина"}
-    - {k: "Освіта й досвід", v: "Кандидат медичних наук; дев’ять років доцент Ужгородського національного університету"}
+    - {k: "Освіта й досвід", v: "Кандидат медичних наук (2006); асистент, згодом доцент Ужгородського національного університету"}
     - {k: "Клінічні напрями", v: "Інтенсивна терапія, анестезіологія, нефрологія, екстракорпоральні методи очищення крові"}
   recent_papers: "Останні публікації"
   all_papers: "Усі публікації"

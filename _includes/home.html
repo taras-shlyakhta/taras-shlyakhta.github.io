@@ -8,6 +8,7 @@
         <p class="subhead">{{ t.subhead }}</p>
         <div class="alt">{{ t.name }} · {{ t.alt_names }}</div>
         <p class="lead">{{ t.lead }}</p>
+        {% if t.about %}<p class="about">{{ t.about }}</p>{% endif %}
       </div>
       <figure class="emblem"><img src="/assets/emblem.webp" width="960" height="770" alt="{{ t.emblem_alt }}"></figure>
     </div>
